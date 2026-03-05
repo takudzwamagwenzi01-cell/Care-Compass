@@ -1,0 +1,162 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 28% 17%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 28% 17%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 17%;
+
+    --primary: 213 56% 24%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 213 56% 24%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 174 62% 38%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --success: 152 60% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --info: 205 80% 56%;
+    --info-foreground: 0 0% 100%;
+
+    --border: 214 20% 90%;
+    --input: 214 20% 90%;
+    --ring: 213 56% 24%;
+
+    --radius: 0.625rem;
+
+    --sidebar-background: 213 56% 24%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-primary: 174 62% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 50% 30%;
+    --sidebar-accent-foreground: 210 40% 96%;
+    --sidebar-border: 213 50% 32%;
+    --sidebar-ring: 174 62% 50%;
+    --sidebar-muted: 213 40% 40%;
+
+    --chart-1: 213 56% 24%;
+    --chart-2: 174 62% 38%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 152 60% 40%;
+    --chart-5: 205 80% 56%;
+  }
+
+  .dark {
+    --background: 215 28% 10%;
+    --foreground: 210 40% 96%;
+
+    --card: 215 28% 14%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 215 28% 14%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 174 62% 50%;
+    --primary-foreground: 215 28% 10%;
+
+    --secondary: 215 20% 20%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 215 20% 18%;
+    --muted-foreground: 215 16% 60%;
+
+    --accent: 174 62% 38%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --success: 152 60% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --info: 205 80% 56%;
+    --info-foreground: 0 0% 100%;
+
+    --border: 215 20% 22%;
+    --input: 215 20% 22%;
+    --ring: 174 62% 50%;
+
+    --sidebar-background: 215 28% 8%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-primary: 174 62% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 28% 14%;
+    --sidebar-accent-foreground: 210 40% 96%;
+    --sidebar-border: 215 20% 18%;
+    --sidebar-ring: 174 62% 50%;
+    --sidebar-muted: 215 16% 40%;
+
+    --chart-1: 174 62% 50%;
+    --chart-2: 213 56% 50%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 152 60% 50%;
+    --chart-5: 205 80% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .kpi-card {
+    @apply bg-card rounded-xl border p-6 shadow-sm transition-shadow hover:shadow-md;
+  }
+
+  .status-safe {
+    @apply bg-success/10 text-success border-success/20;
+  }
+
+  .status-warning {
+    @apply bg-warning/10 text-warning border-warning/20;
+  }
+
+  .status-critical {
+    @apply bg-destructive/10 text-destructive border-destructive/20;
+  }
+
+  .page-header {
+    @apply mb-6;
+  }
+
+  .page-title {
+    @apply text-2xl font-bold text-foreground;
+  }
+
+  .page-description {
+    @apply text-sm text-muted-foreground mt-1;
+  }
+}
